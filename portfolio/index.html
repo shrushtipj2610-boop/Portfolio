@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shrushti Jadhav | Online Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading portfolio">
+    <div class="loader-ring"></div>
+    <p>Loading portfolio</p>
+  </div>
+
+  <canvas class="liquid-canvas" id="liquidCanvas" aria-hidden="true"></canvas>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="energy-veil veil-one"></span>
+    <span class="energy-veil veil-two"></span>
+    <span class="light-current current-one"></span>
+    <span class="light-current current-two"></span>
+    <span class="depth-film"></span>
+    <span class="refraction-layer"></span>
+  </div>
+
+  <header class="site-header" id="home">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#home">
+        <span>Online Portfolio</span>
+        <small>Designing useful digital products</small>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact Us</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark and light mode">
+          <span class="theme-icon" aria-hidden="true">D</span>
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero section-pad reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Shrushti Jadhav</h1>
+        <h2 class="typing-line">I build <span id="typedText"></span></h2>
+        <p>
+          Hi, I am a passionate first-year B.Tech student at Indira College of
+          Engineering specialising in UI/UX design and frontend development.
+          I like to build beautiful digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact"><span aria-hidden="true">+</span> Hire Me</a>
+          <a class="btn btn-ghost" href="#projects"><span aria-hidden="true">[]</span> View Work</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/shrushti_formalpic_hero.png" alt="Shrushti Jadhav seated in formal attire">
+      </div>
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+  </header>
+
+  <main>
+    <section class="about section-pad reveal" id="about">
+      <div class="about-image">
+        <img src="assets/shrushti_formalpic.png" alt="Shrushti Jadhav full formal portfolio portrait">
+      </div>
+      <div class="about-copy">
+        <div class="section-heading align-left">
+          <h2>About Me</h2>
+          <span></span>
+        </div>
+        <h3>UI/UX Designer &amp; Frontend Developer crafting beautiful digital experiences.</h3>
+        <p>
+          I'm a first-year B.Tech student at Indira College of Engineering with a
+          deep passion for UI/UX design and frontend development. I believe great
+          design is about empathy, understanding users and crafting experiences
+          they love. I blend creativity with code to build intuitive, responsive
+          web interfaces.
+        </p>
+        <div class="about-stats" aria-label="Profile highlights">
+          <span><strong>6+</strong> Skills</span>
+          <span><strong>3</strong> Projects</span>
+          <span><strong>3</strong> Certificates</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-pad reveal" id="skills">
+      <div class="section-heading">
+        <h2>Skill</h2>
+        <span></span>
+      </div>
+      <p class="section-subtitle">Technologies and tools I work with to bring ideas to life.</p>
+      <div class="skill-list" aria-label="Skills list">
+        <button class="skill-card tilt-card" type="button" data-skill="HTML" data-level="92" data-experience="Advanced Beginner" data-projects="Zomato Clone, Portfolio Website" data-description="I use semantic HTML to create accessible page structure, clean sections, forms, links, and content layouts.">
+          <i aria-hidden="true">H</i>
+          <span>HTML</span>
+          <em><b style="width: 92%"></b></em>
+        </button>
+        <button class="skill-card tilt-card" type="button" data-skill="CSS" data-level="88" data-experience="Intermediate" data-projects="Portfolio Website, MindMitra Designs, Zomato Clone" data-description="I build responsive layouts, glassmorphism cards, animations, hover effects, and polished visual systems with CSS.">
+          <i aria-hidden="true">C</i>
+          <span>CSS</span>
+          <em><b style="width: 88%"></b></em>
+        </button>
+        <button class="skill-card tilt-card" type="button" data-skill="Figma" data-level="86" data-experience="Intermediate" data-projects="MindMitra Login Screen, MindMitra Landing Page" data-description="I design modern UI layouts, landing pages, login screens, and visual flows using Figma.">
+          <i aria-hidden="true">F</i>
+          <span>Figma</span>
+          <em><b style="width: 86%"></b></em>
+        </button>
+        <button class="skill-card tilt-card" type="button" data-skill="C Programming" data-level="72" data-experience="Foundation" data-projects="Programming practice, C course exercises" data-description="I understand programming fundamentals such as variables, loops, conditionals, functions, and problem solving in C.">
+          <i aria-hidden="true">C</i>
+          <span>C</span>
+          <em><b style="width: 72%"></b></em>
+        </button>
+        <button class="skill-card tilt-card" type="button" data-skill="Python" data-level="78" data-experience="Foundation Plus" data-projects="Python Bootcamp exercises, automation practice" data-description="I use Python for logic building, beginner automation, and structured problem solving.">
+          <i aria-hidden="true">Py</i>
+          <span>Python</span>
+          <em><b style="width: 78%"></b></em>
+        </button>
+      </div>
+    </section>
+
+    <section class="projects section-pad reveal" id="projects">
+      <div class="section-heading">
+        <h2>Projects</h2>
+        <span></span>
+      </div>
+      <p class="section-subtitle">A collection of my work in web development and UI/UX design.</p>
+      <div class="project-grid">
+        <article class="project-card tilt-card" tabindex="0" data-title="Zomato Clone" data-image="assets/zomato-project.png" data-description="A restaurant UI clone built with HTML, CSS and JavaScript featuring search, categories and restaurant listings." data-github="https://github.com/shrushtipj2610-boop/Zomato-clone" data-live="">
+          <img src="assets/zomato-project.png" alt="Zomato clone website preview">
+          <div class="project-content">
+            <span class="card-icon" aria-hidden="true">UI</span>
+            <h3>Zomato Clone</h3>
+            <p>
+              A restaurant UI clone built with HTML, CSS and JavaScript featuring
+              search, categories and restaurant listings.
+            </p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://github.com/shrushtipj2610-boop/Zomato-clone" aria-label="View Zomato Clone code">View Code &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" tabindex="0" data-title="Figma Designs" data-image="assets/mindmitra-login.png" data-description="Modern landing page and login screen designs for MindMitra, focused on wellness branding and clean onboarding." data-github="" data-live="assets/mindmitra-landing.png">
+          <div class="project-gallery" aria-label="MindMitra landing page previews">
+            <a href="assets/mindmitra-login.png" aria-label="Open MindMitra login page design">
+              <img src="assets/mindmitra-login.png" alt="MindMitra login page design preview">
+            </a>
+            <a href="assets/mindmitra-landing.png" aria-label="Open MindMitra landing page design">
+              <img src="assets/mindmitra-landing.png" alt="MindMitra landing page hero design preview">
+            </a>
+          </div>
+          <div class="project-content">
+            <span class="card-icon" aria-hidden="true">FG</span>
+            <h3>Figma Designs</h3>
+            <p>
+              Modern, conversion-focused landing pages designed in Figma, from
+              wellness app screens to login screens with social authentication.
+            </p>
+            <div class="tags">
+              <span>Figma</span>
+              <span>UI/UX Design</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card" tabindex="0" data-title="Farm Shield" data-image="assets/farm-shield-project.png" data-description="An agriculture-focused web project for crop protection and farm monitoring, with a clean interface for farmers and field insights." data-github="" data-live="https://farm-shield-three.vercel.app/">
+          <img src="assets/farm-shield-project.png" alt="Farm Shield agriculture protection dashboard preview">
+          <div class="project-content">
+            <span class="card-icon" aria-hidden="true">⌁</span>
+            <h3>Farm Shield</h3>
+            <p>
+              An agriculture-focused web project for crop protection and farm
+              monitoring, with a clean interface for farmers and field insights.
+            </p>
+            <div class="tags">
+              <span>Web App</span>
+              <span>Agriculture</span>
+              <span>Frontend</span>
+            </div>
+            <a href="https://farm-shield-three.vercel.app/" aria-label="View Farm Shield live project">View Project &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume section-pad reveal" id="resume">
+      <div class="section-heading">
+        <h2>Resume</h2>
+        <span></span>
+      </div>
+      <p class="section-subtitle">A quick look at my education and achievements.</p>
+      <div class="resume-grid">
+        <article class="tilt-card">
+          <span class="card-icon" aria-hidden="true">TP</span>
+          <h3>GCC TBC Typing Exam</h3>
+          <p>Passed with Distinction, 30 &amp; 40 WPM.</p>
+        </article>
+        <article class="tilt-card">
+          <span class="card-icon" aria-hidden="true">AC</span>
+          <h3>Academic Performance</h3>
+          <p>10th Grade: 86% and 12th Grade: 84%.</p>
+        </article>
+        <article class="tilt-card">
+          <span class="card-icon" aria-hidden="true">89</span>
+          <h3>CET Score</h3>
+          <p>89 Percentile.</p>
+        </article>
+      </div>
+      <div class="certificate-grid" aria-label="Certificates">
+        <article class="certificate-card tilt-card">
+          <a href="assets/certificate_c.png" aria-label="Open C Programming certificate">
+            <img src="assets/certificate_c.png" alt="C Programming Course for Beginners certificate">
+          </a>
+          <div>
+            <h3>C Programming Course</h3>
+            <p>Certificate of Completion for C Programming Course for Beginners.</p>
+          </div>
+        </article>
+        <article class="certificate-card tilt-card">
+          <a href="assets/certificate_py.png" aria-label="Open Python Bootcamp certificate">
+            <img src="assets/certificate_py.png" alt="7-Days Python Bootcamp certificate">
+          </a>
+          <div>
+            <h3>Python Bootcamp</h3>
+            <p>Certificate of Completion for 7-Days Python Bootcamp.</p>
+          </div>
+        </article>
+        <article class="certificate-card tilt-card">
+          <a href="assets/certificate_iot.png" aria-label="Open AI for Rural Empowerment certificate">
+            <img src="assets/certificate_iot.png" alt="AI for Rural Empowerment training programme certificate">
+          </a>
+          <div>
+            <h3>AI for Rural Empowerment</h3>
+            <p>Certificate of Achievement for the 2-week hands-on AI and AgriTech training programme.</p>
+          </div>
+        </article>
+      </div>
+      <a class="btn resume-btn" href="resume.pdf" target="_blank" rel="noopener" download="Shrushti-Jadhav-Resume.pdf">Download Resume</a>
+    </section>
+
+    <section class="contact section-pad reveal" id="contact">
+      <div class="section-heading">
+        <h2>Contact Us</h2>
+        <span></span>
+      </div>
+      <p class="section-subtitle">Let's connect and create something amazing together.</p>
+      <div class="contact-grid">
+        <a class="contact-card tilt-card" href="mailto:shrushtipj2610@gmail.com?subject=Portfolio%20Contact">
+          <i aria-hidden="true">@</i>
+          <span>Email</span>
+          <strong>shrushtipj2610@gmail.com</strong>
+        </a>
+        <a class="contact-card tilt-card" href="https://www.linkedin.com/in/shrushti-jadhav-14082b36b">
+          <i aria-hidden="true">in</i>
+          <span>LinkedIn</span>
+          <strong>Shrushti Jadhav</strong>
+        </a>
+        <a class="contact-card tilt-card" href="https://github.com/shrushtipj2610-boop">
+          <i aria-hidden="true">GH</i>
+          <span>GitHub</span>
+          <strong>shrushtipj2610-boop</strong>
+        </a>
+      </div>
+      <form class="contact-form" action="https://formsubmit.co/shrushtipj2610@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New portfolio message">
+        <input type="hidden" name="_template" value="table">
+        <input class="hidden-field" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <div class="form-row">
+          <label for="contactName">Name</label>
+          <input id="contactName" type="text" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="contactEmail">Email</label>
+          <input id="contactEmail" type="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-row full">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message" required></textarea>
+        </div>
+        <button class="btn contact-submit" type="submit">Send Email</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Shrushti Jadhav. All rights reserved.</p>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Close project popup">&times;</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <div class="modal-actions">
+          <a class="btn" id="modalGithub" href="#">GitHub</a>
+          <a class="btn btn-ghost" id="modalLive" href="#">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="skillModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="skillModalTitle">
+    <div class="modal-panel skill-modal-panel">
+      <button class="modal-close skill-close" type="button" aria-label="Close skill popup">&times;</button>
+      <div class="modal-content">
+        <span class="card-icon" id="skillModalIcon" aria-hidden="true">SK</span>
+        <h3 id="skillModalTitle"></h3>
+        <p id="skillModalDescription"></p>
+        <div class="skill-detail-grid">
+          <span><strong>Experience</strong><em id="skillModalExperience"></em></span>
+          <span><strong>Projects</strong><em id="skillModalProjects"></em></span>
+        </div>
+        <div class="modal-progress" aria-label="Skill progress">
+          <em><b id="skillModalBar"></b></em>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
